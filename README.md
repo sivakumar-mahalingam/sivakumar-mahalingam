@@ -48,8 +48,8 @@ Working on Big Data and cloud platforms (AWS, Azure) and LLM applications. Maint
   <img src="profile-cards/profile.svg" alt="Contribution summary" width="100%" />
 </p>
 <p align="center">
-  <img src="profile-cards/stats.svg" alt="GitHub stats" width="49%" />
-  <img src="profile-cards/languages.svg" alt="Top languages by commit" width="49%" />
+  <img src="profile-cards/stats.svg" alt="GitHub stats" width="55.5%" />
+  <img src="profile-cards/languages.svg" alt="Top languages by commit" width="42.5%" />
 </p>
 
 ### Open Source Contributions
