@@ -20,6 +20,8 @@ START = "<!-- OSS-CONTRIBUTIONS:START -->"
 END = "<!-- OSS-CONTRIBUTIONS:END -->"
 LANDSCAPE = "https://raw.githubusercontent.com/cncf/landscape/master/landscape.yml"
 FOUNDATION_BY_ORG = {"apache": "Apache Software Foundation"}
+# GitHub "Organization" accounts that are not real organizations (tutorial repos etc.)
+EXCLUDE_ORGS = {o.strip().lower() for o in os.environ.get("EXCLUDE_ORGS", "").split(",") if o.strip()}
 
 
 def api(path):
@@ -79,6 +81,8 @@ def main():
     cncf = cncf_orgs()
     rows = []
     for owner in repos:
+        if owner.lower() in EXCLUDE_ORGS:
+            continue
         if api(f"/users/{owner}").get("type") != "Organization":
             continue
         if merged[owner] == 0 and opened[owner] == 0:

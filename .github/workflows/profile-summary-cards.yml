@@ -55,6 +55,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+          EXCLUDE_ORGS: firstcontributions
         run: python3 .github/scripts/oss_contributions.py README.md
 
       - name: Commit cards
