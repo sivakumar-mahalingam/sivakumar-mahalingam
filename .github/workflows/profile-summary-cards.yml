@@ -46,7 +46,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&custom_title=Stats&title_color=006AFF&text_color=417E87&icon_color=0579C3&ring_color=006AFF&bg_color=00000000
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&custom_title=Stats&title_color=006AFF&text_color=417E87&icon_color=0579C3&ring_color=006AFF&bg_color=00000000&card_width=340&text_bold=false
           path: profile-cards/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
