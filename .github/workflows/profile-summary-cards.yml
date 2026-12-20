@@ -21,14 +21,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile-snake/snake-light.svg?palette=github-light
-            profile-snake/snake-dark.svg?palette=github-dark
-
       - name: Generate summary cards
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
@@ -39,12 +31,3 @@ jobs:
           THEME: transparent
           EXCLUDE: HTML,CSS,SCSS,Dockerfile,Shell,Makefile,Procfile
 
-      - name: Commit snake
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-snake
-          git diff --cached --quiet && exit 0
-          git commit -m "Update contribution snake"
-          git pull --rebase origin "${{ github.ref_name }}"
-          git push origin "HEAD:${{ github.ref_name }}"
