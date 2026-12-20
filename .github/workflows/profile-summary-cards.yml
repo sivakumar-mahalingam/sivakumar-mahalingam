@@ -5,7 +5,6 @@ on:
     - cron: "17 2 * * *" # daily
   workflow_dispatch:
   push:
-    branches: [main]
     paths:
       - .github/workflows/profile-summary-cards.yml
 
@@ -21,5 +20,5 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
-          BRANCH_NAME: main
+          BRANCH_NAME: ${{ github.ref_name }}
           THEME: transparent
