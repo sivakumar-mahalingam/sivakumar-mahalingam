@@ -7,7 +7,7 @@ on:
   push:
     paths:
       - .github/workflows/profile-summary-cards.yml
-      - .github/scripts/strip_location.py
+      - .github/scripts/**
 
 permissions:
   contents: write
@@ -51,13 +51,19 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
+      - name: Update open source contributions table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+        run: python3 .github/scripts/oss_contributions.py README.md
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A profile-summary-card-output profile-cards
+          git add -A profile-summary-card-output profile-cards README.md
           git diff --cached --quiet && exit 0
-          git commit -m "Update profile summary cards"
+          git commit -m "Update profile cards and contributions"
           git pull --rebase origin "${{ github.ref_name }}"
           git push origin "HEAD:${{ github.ref_name }}"
 

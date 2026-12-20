@@ -54,15 +54,5 @@ Working on Big Data and cloud platforms (AWS, Azure) and LLM applications. Maint
 
 ### Open Source Contributions
 
-| Organization | Project | What it is | Contributions |
-|---|---|---|---|
-| Apache Software Foundation | [Apache Amoro](https://github.com/apache/amoro) | Lakehouse management system for Apache Iceberg and other table formats | [16 merged PRs](https://github.com/apache/amoro/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): AMS, optimizer (Spark 4.1 support), metrics, common |
-| Apache Software Foundation | [Apache Sourcelume Registry](https://github.com/apache/sourcelume-registry) | Registry for signed provenance records of AI training datasets | [2 merged PRs](https://github.com/apache/sourcelume-registry/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): dataset update API, contributing guide |
-| Lakekeeper | [Lakekeeper](https://github.com/lakekeeper/lakekeeper) | Apache Iceberg REST catalog written in Rust | [7 merged PRs](https://github.com/lakekeeper/lakekeeper/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): IO, UI, OPA bridge, contributor docs |
-| Lakekeeper | [Lakekeeper Helm Charts](https://github.com/lakekeeper/lakekeeper-charts) | Helm charts for deploying Lakekeeper on Kubernetes | [1 merged PR](https://github.com/lakekeeper/lakekeeper-charts/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): KV2 secret mount fix |
-| Polars | [Polars](https://github.com/pola-rs/polars) | DataFrame library written in Rust | [1 merged PR](https://github.com/pola-rs/polars/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): extension type schema fix |
-| OpenTelemetry | [OpenTelemetry Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) | Instrumentation libraries for OpenTelemetry Python | [1 merged PR](https://github.com/open-telemetry/opentelemetry-python-contrib/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): Tornado server metrics fix |
-| rezer-bleede | [dbt-Workbench](https://github.com/rezer-bleede/dbt-Workbench) | Self-hosted dbt UI and control plane | [1 merged PR](https://github.com/rezer-bleede/dbt-Workbench/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): code of conduct |
-| LangChain UAE Community | [LangChain UAE Community Meetings](https://github.com/IvanReznikov/LangChain-Community-Meetings-in-UAE) | Slides, code and resources from LangChain UAE meetups | [2 merged PRs](https://github.com/IvanReznikov/LangChain-Community-Meetings-in-UAE/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): project showcase, LLM invoke fix |
-| Sumiya92 | [AudioLLM-ChatEngine](https://github.com/Sumiya92/AudioLLM-ChatEngine) | Streamlit app for chatting over audio files (LangChain, ChromaDB, OpenAI) | [9 merged PRs](https://github.com/Sumiya92/AudioLLM-ChatEngine/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): architecture, tests, dependencies |
-| First Contributions | [First Contributions](https://github.com/firstcontributions/first-contributions) | Beginner guide to making a first open-source contribution | [1 merged PR](https://github.com/firstcontributions/first-contributions/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): Tamil translation update |
+<!-- OSS-CONTRIBUTIONS:START -->
+<!-- OSS-CONTRIBUTIONS:END -->
