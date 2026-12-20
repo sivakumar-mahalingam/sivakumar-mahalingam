@@ -8,7 +8,7 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Sivakumar Mahalingam&#39;s GitHub Stats, Rank: A-</title>
+        <title id="titleId">Stats, Rank: A-</title>
         <desc id="descId">Total Stars Earned: 204, Total Commits  : 628, Total PRs: 78, Total Issues: 46, Contributed to (last year): 11</desc>
         <style>
           .header {
@@ -118,7 +118,7 @@
           height="99%"
           stroke="#e4e2e2"
           width="466"
-          fill="#ffffff00"
+          fill="#00000000"
           stroke-opacity="0"
         />
 
@@ -133,7 +133,7 @@
         y="0"
         class="header"
         data-testid="header"
-      >Sivakumar Mahalingam&#39;s GitHub Stats</text>
+      >Stats</text>
     </g>
       </g>
     
