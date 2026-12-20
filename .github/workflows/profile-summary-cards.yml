@@ -36,11 +36,20 @@ jobs:
       - name: Remove location from profile card
         run: python3 .github/scripts/strip_location.py profile-summary-card-output/*/0-profile-details.svg
 
+      - name: Generate stats card (all-time commits)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&theme=transparent
+          path: profile-stats/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
       - name: Commit cards
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add profile-summary-card-output
+          git add profile-summary-card-output profile-stats
           git diff --cached --quiet && exit 0
           git commit -m "Update profile summary cards"
           git pull --rebase origin "${{ github.ref_name }}"
