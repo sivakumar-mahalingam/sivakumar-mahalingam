@@ -36,7 +36,7 @@ Working on Big Data and cloud platforms (AWS, Azure) and LLM applications. Maint
 | Area | Certifications |
 |---|---|
 | AWS | Solutions Architect - Professional, Solutions Architect - Associate, Developer - Associate |
-| Azure | Solutions Architect Expert, Azure Fundamentals, Azure Data Fundamentals |
+| Azure | Solutions Architect Expert, Agentic AI Business Solutions Architect |
 | Enterprise Architecture | TOGAF Certified (The Open Group) |
 | Data | MIT Data Architect, Stanford SQL |
 | Process | Lean Six Sigma Green Belt (LSSGB) |
