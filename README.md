@@ -4,8 +4,8 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sivakumar-mahalingam/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://medium.com/@sivakumar-mahalingam/"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium" /></a>
-  <a href="https://pypi.org/user/sivakumar-mahalingam/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=white" alt="PyPI" /></a>
+  <a href="https://medium.com/@sivakumar-mahalingam/"><img src="https://img.shields.io/badge/Medium-000000?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMy41NCAxMmE2LjggNi44IDAgMCAxLTYuNzcgNi44MkE2LjggNi44IDAgMCAxIDAgMTJhNi44IDYuOCAwIDAgMSA2Ljc3LTYuODJBNi44IDYuOCAwIDAgMSAxMy41NCAxMnptNy40MiAwYzAgMy41NC0xLjUxIDYuNDItMy4zOCA2LjQyLTEuODcgMC0zLjM5LTIuODgtMy4zOS02LjQyczEuNTItNi40MiAzLjM5LTYuNDIgMy4zOCAyLjg4IDMuMzggNi40Mk0yNCAxMmMwIDMuMTctLjUzIDUuNzUtMS4xOSA1Ljc1LS42NiAwLTEuMTktMi41OC0xLjE5LTUuNzVzLjUzLTUuNzUgMS4xOS01Ljc1QzIzLjQ3IDYuMjUgMjQgOC44MyAyNCAxMnoiLz48L3N2Zz4%3D" alt="Medium" /></a>
+  <a href="https://pypi.org/user/sivakumar-mahalingam/"><img src="https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=python&logoColor=white" alt="PyPI" /></a>
   <img src="https://komarev.com/ghpvc/?username=sivakumar-mahalingam&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile views" />
 </p>
 
