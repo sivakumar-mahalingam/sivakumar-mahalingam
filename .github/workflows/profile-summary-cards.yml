@@ -1,4 +1,4 @@
-name: Profile cards
+name: Profile summary cards
 
 on:
   schedule:
@@ -7,6 +7,7 @@ on:
   push:
     paths:
       - .github/workflows/profile-summary-cards.yml
+      - .github/scripts/strip_location.py
 
 permissions:
   contents: write
@@ -29,5 +30,19 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           BRANCH_NAME: ${{ github.ref_name }}
           THEME: transparent
-          EXCLUDE: HTML,CSS,SCSS,Dockerfile,Shell,Makefile,Procfile
+          EXCLUDE: HTML,CSS,SCSS,Dockerfile,Shell,Makefile,Procfile,Open Policy Agent
+          AUTO_PUSH: false
+
+      - name: Remove location from profile card
+        run: python3 .github/scripts/strip_location.py profile-summary-card-output/*/0-profile-details.svg
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile-summary-card-output
+          git diff --cached --quiet && exit 0
+          git commit -m "Update profile summary cards"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
 

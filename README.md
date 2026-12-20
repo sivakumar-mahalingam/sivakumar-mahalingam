@@ -51,3 +51,12 @@ Working on Big Data and cloud platforms (AWS, Azure) and LLM applications. Maint
   <img src="profile-summary-card-output/transparent/3-stats.svg" alt="GitHub stats" width="49%" />
   <img src="profile-summary-card-output/transparent/2-most-commit-language.svg" alt="Top languages by commit" width="49%" />
 </p>
+
+### Open Source Contributions
+
+| Project | What it is | Contributions |
+|---|---|---|
+| [Apache Amoro](https://github.com/apache/amoro) | Lakehouse management system for Apache Iceberg and other table formats | [16 merged PRs](https://github.com/apache/amoro/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged): AMS, optimizer (Spark 4.1 support), metrics, common |
+| [Lakekeeper](https://github.com/lakekeeper/lakekeeper) | Apache Iceberg REST catalog written in Rust | [7 merged PRs](https://github.com/lakekeeper/lakekeeper/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged) across catalog, UI and OPA bridge, plus a [Helm chart fix](https://github.com/lakekeeper/lakekeeper-charts/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged) |
+| [Polars](https://github.com/pola-rs/polars) | DataFrame library written in Rust | [Extension type schema fix](https://github.com/pola-rs/polars/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged) |
+| [OpenTelemetry Python Contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) | Instrumentation libraries for OpenTelemetry Python | [Tornado server metrics fix](https://github.com/open-telemetry/opentelemetry-python-contrib/pulls?q=is%3Apr+author%3Asivakumar-mahalingam+is%3Amerged) |
