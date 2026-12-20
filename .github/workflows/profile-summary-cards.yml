@@ -1,0 +1,70 @@
+name: Profile summary cards
+
+on:
+  schedule:
+    - cron: "17 2 * * *" # daily
+  workflow_dispatch:
+  push:
+    paths:
+      - .github/workflows/profile-summary-cards.yml
+      - .github/scripts/**
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref_name }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate summary cards
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: ${{ github.ref_name }}
+          THEME: transparent
+          EXCLUDE: HTML,CSS,SCSS,Dockerfile,Shell,Makefile,Procfile,Open Policy Agent
+          AUTO_PUSH: false
+
+      - name: Remove location from profile card
+        run: python3 .github/scripts/strip_location.py profile-summary-card-output/*/0-profile-details.svg
+
+      - name: Copy cards used by README
+        run: |
+          mkdir -p profile-cards
+          cp profile-summary-card-output/transparent/0-profile-details.svg profile-cards/profile.svg
+          cp profile-summary-card-output/transparent/2-most-commit-language.svg profile-cards/languages.svg
+
+      - name: Generate stats card (all-time commits)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_border=true&custom_title=Stats&title_color=006AFF&text_color=417E87&icon_color=0579C3&ring_color=006AFF&bg_color=00000000&card_width=437&text_bold=false
+          path: profile-cards/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Update open source contributions table
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          EXCLUDE_ORGS: firstcontributions
+        run: python3 .github/scripts/oss_contributions.py README.md
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A profile-summary-card-output profile-cards README.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Update profile cards and contributions"
+          git pull --rebase origin "${{ github.ref_name }}"
+          git push origin "HEAD:${{ github.ref_name }}"
+
