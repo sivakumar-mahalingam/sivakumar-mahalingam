@@ -13,7 +13,7 @@
 
 ## About
 
-Working on Big Data and cloud platforms (AWS, Azure) and LLM applications. Maintainer of [FastMRZ](https://github.com/sivakumar-mahalingam/fastmrz). Open to collaboration.
+Working on Big Data and cloud platforms (AWS, Azure) and LLM applications. Creator of [FastMRZ](https://github.com/sivakumar-mahalingam/fastmrz). Open to collaboration.
 
 ## Tech Stack
 
