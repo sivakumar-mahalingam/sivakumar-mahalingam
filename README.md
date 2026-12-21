@@ -57,7 +57,7 @@ Working on Big Data and cloud platforms (AWS, Azure) and LLM applications. Creat
 <!-- OSS-CONTRIBUTIONS:START -->
 | Organization | Website | Foundation | Projects | Merged PRs | Open PRs |
 |---|---|---|---|---:|---:|
-| [The Apache Software Foundation](https://github.com/apache) | [apache.org](https://www.apache.org/) | Apache Software Foundation | [amoro](https://github.com/apache/amoro), [burr](https://github.com/apache/burr), [sourcelume-registry](https://github.com/apache/sourcelume-registry) | 18 | 6 |
+| [The Apache Software Foundation](https://github.com/apache) | [apache.org](https://www.apache.org/) | Apache Software Foundation | [amoro](https://github.com/apache/amoro), [burr](https://github.com/apache/burr), [sourcelume-registry](https://github.com/apache/sourcelume-registry) | 19 | 5 |
 | [Lakekeeper](https://github.com/lakekeeper) | [lakekeeper.io](http://lakekeeper.io) | - | [lakekeeper](https://github.com/lakekeeper/lakekeeper), [lakekeeper-charts](https://github.com/lakekeeper/lakekeeper-charts) | 8 | 0 |
 | [Polars](https://github.com/pola-rs) | [pola.rs](https://www.pola.rs/) | - | [polars](https://github.com/pola-rs/polars) | 1 | 1 |
 | [OpenTelemetry - CNCF](https://github.com/open-telemetry) | [opentelemetry.io](https://opentelemetry.io) | CNCF (Graduated) | [opentelemetry-python-contrib](https://github.com/open-telemetry/opentelemetry-python-contrib) | 1 | 0 |
